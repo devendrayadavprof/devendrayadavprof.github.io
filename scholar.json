@@ -1,8 +1,8 @@
 {
-  "citations": 687,
+  "citations": 697,
   "h_index": 16,
   "i10_index": 20,
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "source": "Google Scholar",
   "articles": [
     {
@@ -13,7 +13,7 @@
     {
       "title": "Evolution of hydrogen bubbles on a microelectrode driven by constant currents and its impact on potential response",
       "year": "2024",
-      "cited_by": 54
+      "cited_by": 55
     },
     {
       "title": "Rapid detachment of hydrogen bubbles for electrolytic water splitting driven by combined effects of Marangoni force and the electrostatic repulsion",
@@ -26,24 +26,24 @@
       "cited_by": 45
     },
     {
+      "title": "Unveiling micro-and nanoscale bubble dynamics for enhanced electrochemical water splitting",
+      "year": "2025",
+      "cited_by": 42
+    },
+    {
+      "title": "Hydrogen bubble evolution and gas transport mechanism on a microelectrode determined by cathodic potential and temperature",
+      "year": "2024",
+      "cited_by": 40
+    },
+    {
       "title": "Density variation in nanofluids as a function of concentration and temperature",
       "year": "2021",
       "cited_by": 40
     },
     {
-      "title": "Unveiling micro-and nanoscale bubble dynamics for enhanced electrochemical water splitting",
-      "year": "2025",
-      "cited_by": 39
-    },
-    {
-      "title": "Hydrogen bubble evolution and gas transport mechanism on a microelectrode determined by cathodic potential and temperature",
-      "year": "2024",
-      "cited_by": 39
-    },
-    {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of numerical studies",
       "year": "2024",
-      "cited_by": 34
+      "cited_by": 35
     },
     {
       "title": "A unique multilayer perceptron model (ANN) for different oxide/EG nanofluid\u2019s viscosity from the experimental study",
@@ -58,7 +58,7 @@
     {
       "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
       "year": "2025",
-      "cited_by": 29
+      "cited_by": 31
     },
     {
       "title": "Comprehensive study of magnesium based metal matrix composite",
@@ -66,19 +66,19 @@
       "cited_by": 26
     },
     {
+      "title": "The insight flow characteristics of concentrated MWCNT in water base fluid: experimental study and ANN modelling",
+      "year": "2021",
+      "cited_by": 21
+    },
+    {
       "title": "Rheological characteristics of CeO2, Al2O3 and their hybrid mixture in ethylene glycol base fluid in the wide range of temperature and concentration",
       "year": "2020",
       "cited_by": 21
     },
     {
-      "title": "The insight flow characteristics of concentrated MWCNT in water base fluid: experimental study and ANN modelling",
-      "year": "2021",
-      "cited_by": 20
-    },
-    {
       "title": "Combined effects of bubble size ratio on coalescence-driven dynamics and electrode dimensions on electrolytic performance",
       "year": "2025",
-      "cited_by": 18
+      "cited_by": 19
     },
     {
       "title": "Numerical analysis of a helical spiral microevaporator-microreformer system for enhanced methanol conversion and hydrogen production",
