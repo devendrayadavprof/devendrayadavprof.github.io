@@ -1,14 +1,14 @@
 {
-  "citations": 697,
-  "h_index": 16,
+  "citations": 703,
+  "h_index": 17,
   "i10_index": 20,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "Google Scholar",
   "articles": [
     {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of experimental studies",
       "year": "2023",
-      "cited_by": 78
+      "cited_by": 79
     },
     {
       "title": "Evolution of hydrogen bubbles on a microelectrode driven by constant currents and its impact on potential response",
@@ -28,7 +28,7 @@
     {
       "title": "Unveiling micro-and nanoscale bubble dynamics for enhanced electrochemical water splitting",
       "year": "2025",
-      "cited_by": 42
+      "cited_by": 43
     },
     {
       "title": "Hydrogen bubble evolution and gas transport mechanism on a microelectrode determined by cathodic potential and temperature",
@@ -51,14 +51,14 @@
       "cited_by": 33
     },
     {
-      "title": "A comprehensive review of the effects of various factors on the thermal conductivity and rheological characteristics of CNT nanofluids: D. Yadav, M. Sanserwal",
-      "year": "2023",
+      "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
+      "year": "2025",
       "cited_by": 32
     },
     {
-      "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
-      "year": "2025",
-      "cited_by": 31
+      "title": "A comprehensive review of the effects of various factors on the thermal conductivity and rheological characteristics of CNT nanofluids: D. Yadav, M. Sanserwal",
+      "year": "2023",
+      "cited_by": 32
     },
     {
       "title": "Comprehensive study of magnesium based metal matrix composite",
@@ -88,7 +88,7 @@
     {
       "title": "The scope and adaptation strategy for autonomous vehicles from the perspective of Indian smart city",
       "year": "2023",
-      "cited_by": 15
+      "cited_by": 17
     },
     {
       "title": "Enhancing the thermal performance of a double pipe heat exchanger in turbulent flow conditions",
@@ -103,7 +103,7 @@
     {
       "title": "Dual Marangoni-regulated bubble dynamics and potential oscillations during electrocatalytic hydrogen evolution",
       "year": "2026",
-      "cited_by": 11
+      "cited_by": 12
     },
     {
       "title": "Experimental investigation on rheology property of MWCNT-Al2O3/water hybrid nanofluid",
