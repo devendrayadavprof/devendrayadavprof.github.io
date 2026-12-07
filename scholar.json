@@ -1,24 +1,29 @@
 {
-  "citations": 703,
+  "citations": 720,
   "h_index": 17,
   "i10_index": 20,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "Google Scholar",
   "articles": [
     {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of experimental studies",
       "year": "2023",
-      "cited_by": 79
+      "cited_by": 80
     },
     {
       "title": "Evolution of hydrogen bubbles on a microelectrode driven by constant currents and its impact on potential response",
       "year": "2024",
-      "cited_by": 55
+      "cited_by": 57
     },
     {
       "title": "Rapid detachment of hydrogen bubbles for electrolytic water splitting driven by combined effects of Marangoni force and the electrostatic repulsion",
       "year": "2024",
-      "cited_by": 54
+      "cited_by": 55
+    },
+    {
+      "title": "Unveiling micro-and nanoscale bubble dynamics for enhanced electrochemical water splitting",
+      "year": "2025",
+      "cited_by": 46
     },
     {
       "title": "Enhancing hydrogen bubble release from a microelectrode through precise tuning of Marangoni forces with nonionic surfactant",
@@ -26,14 +31,9 @@
       "cited_by": 45
     },
     {
-      "title": "Unveiling micro-and nanoscale bubble dynamics for enhanced electrochemical water splitting",
-      "year": "2025",
-      "cited_by": 43
-    },
-    {
       "title": "Hydrogen bubble evolution and gas transport mechanism on a microelectrode determined by cathodic potential and temperature",
       "year": "2024",
-      "cited_by": 40
+      "cited_by": 41
     },
     {
       "title": "Density variation in nanofluids as a function of concentration and temperature",
@@ -43,17 +43,17 @@
     {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of numerical studies",
       "year": "2024",
+      "cited_by": 36
+    },
+    {
+      "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
+      "year": "2025",
       "cited_by": 35
     },
     {
       "title": "A unique multilayer perceptron model (ANN) for different oxide/EG nanofluid\u2019s viscosity from the experimental study",
       "year": "2020",
       "cited_by": 33
-    },
-    {
-      "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
-      "year": "2025",
-      "cited_by": 32
     },
     {
       "title": "A comprehensive review of the effects of various factors on the thermal conductivity and rheological characteristics of CNT nanofluids: D. Yadav, M. Sanserwal",
@@ -66,6 +66,11 @@
       "cited_by": 26
     },
     {
+      "title": "Combined effects of bubble size ratio on coalescence-driven dynamics and electrode dimensions on electrolytic performance",
+      "year": "2025",
+      "cited_by": 22
+    },
+    {
       "title": "The insight flow characteristics of concentrated MWCNT in water base fluid: experimental study and ANN modelling",
       "year": "2021",
       "cited_by": 21
@@ -74,11 +79,6 @@
       "title": "Rheological characteristics of CeO2, Al2O3 and their hybrid mixture in ethylene glycol base fluid in the wide range of temperature and concentration",
       "year": "2020",
       "cited_by": 21
-    },
-    {
-      "title": "Combined effects of bubble size ratio on coalescence-driven dynamics and electrode dimensions on electrolytic performance",
-      "year": "2025",
-      "cited_by": 19
     },
     {
       "title": "Numerical analysis of a helical spiral microevaporator-microreformer system for enhanced methanol conversion and hydrogen production",
@@ -91,6 +91,11 @@
       "cited_by": 17
     },
     {
+      "title": "Dual Marangoni-regulated bubble dynamics and potential oscillations during electrocatalytic hydrogen evolution",
+      "year": "2026",
+      "cited_by": 14
+    },
+    {
       "title": "Enhancing the thermal performance of a double pipe heat exchanger in turbulent flow conditions",
       "year": "2022",
       "cited_by": 14
@@ -99,11 +104,6 @@
       "title": "A comprehensive experimental analysis for optimal flow configurations in a triple tube heat exchanger (TTHXr)",
       "year": "2022",
       "cited_by": 13
-    },
-    {
-      "title": "Dual Marangoni-regulated bubble dynamics and potential oscillations during electrocatalytic hydrogen evolution",
-      "year": "2026",
-      "cited_by": 12
     },
     {
       "title": "Experimental investigation on rheology property of MWCNT-Al2O3/water hybrid nanofluid",
