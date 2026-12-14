@@ -1,19 +1,19 @@
 {
-  "citations": 720,
+  "citations": 725,
   "h_index": 17,
   "i10_index": 20,
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "source": "Google Scholar",
   "articles": [
     {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of experimental studies",
       "year": "2023",
-      "cited_by": 80
+      "cited_by": 81
     },
     {
       "title": "Evolution of hydrogen bubbles on a microelectrode driven by constant currents and its impact on potential response",
       "year": "2024",
-      "cited_by": 57
+      "cited_by": 58
     },
     {
       "title": "Rapid detachment of hydrogen bubbles for electrolytic water splitting driven by combined effects of Marangoni force and the electrostatic repulsion",
@@ -43,7 +43,7 @@
     {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of numerical studies",
       "year": "2024",
-      "cited_by": 36
+      "cited_by": 37
     },
     {
       "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
@@ -63,7 +63,7 @@
     {
       "title": "Comprehensive study of magnesium based metal matrix composite",
       "year": "2021",
-      "cited_by": 26
+      "cited_by": 27
     },
     {
       "title": "Combined effects of bubble size ratio on coalescence-driven dynamics and electrode dimensions on electrolytic performance",
@@ -71,13 +71,13 @@
       "cited_by": 22
     },
     {
-      "title": "The insight flow characteristics of concentrated MWCNT in water base fluid: experimental study and ANN modelling",
-      "year": "2021",
-      "cited_by": 21
-    },
-    {
       "title": "Rheological characteristics of CeO2, Al2O3 and their hybrid mixture in ethylene glycol base fluid in the wide range of temperature and concentration",
       "year": "2020",
+      "cited_by": 22
+    },
+    {
+      "title": "The insight flow characteristics of concentrated MWCNT in water base fluid: experimental study and ANN modelling",
+      "year": "2021",
       "cited_by": 21
     },
     {
