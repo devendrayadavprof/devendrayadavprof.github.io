@@ -1,8 +1,8 @@
 {
-  "citations": 725,
+  "citations": 727,
   "h_index": 17,
   "i10_index": 20,
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "source": "Google Scholar",
   "articles": [
     {
@@ -96,14 +96,14 @@
       "cited_by": 14
     },
     {
-      "title": "Enhancing the thermal performance of a double pipe heat exchanger in turbulent flow conditions",
+      "title": "A comprehensive experimental analysis for optimal flow configurations in a triple tube heat exchanger (TTHXr)",
       "year": "2022",
       "cited_by": 14
     },
     {
-      "title": "A comprehensive experimental analysis for optimal flow configurations in a triple tube heat exchanger (TTHXr)",
+      "title": "Enhancing the thermal performance of a double pipe heat exchanger in turbulent flow conditions",
       "year": "2022",
-      "cited_by": 13
+      "cited_by": 14
     },
     {
       "title": "Experimental investigation on rheology property of MWCNT-Al2O3/water hybrid nanofluid",
@@ -128,7 +128,7 @@
     {
       "title": "A systematic multi-criteria framework for selecting hydrogen production methods",
       "year": "2026",
-      "cited_by": 5
+      "cited_by": 6
     },
     {
       "title": "The current state and potential of canal top solar power plants in India",
