@@ -82,6 +82,7 @@ nav ul a:hover{color:var(--ink)}
 .hero h1{font-size:clamp(2.2rem,5vw,3.2rem);letter-spacing:-.01em;margin-top:8px}
 .hero .role{margin-top:8px;font-size:1.05rem;color:var(--muted)}
 .hero .role b{color:var(--ink);font-weight:600}
+.hero .role.lab{margin-top:4px;font-size:.95rem}
 .hero .pitch{margin-top:20px;max-width:52ch;font-size:1.1rem}
 .hero figure{margin:0}
 .hero img{display:block;width:100%;height:auto;aspect-ratio:880/719;object-fit:cover;border-radius:8px}
@@ -172,7 +173,7 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
   <div class="wrap">
     <a class="brand" href="#top">Devendra Yadav</a>
     <ul>
-      <li><a href="#about">About</a></li>
+      <li><a href="#about">Profile</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#lab">Hands-on</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -189,7 +190,8 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
         <p class="label">Hydrogen energy · Reactor engineering</p>
         <h1>Devendra Yadav, Ph.D.</h1>
         <p class="role"><b>Postdoctoral Fellow</b>, Department of Chemical Engineering, Technion – Israel Institute of Technology</p>
-        <p class="pitch">I develop compact membrane reactors for onboard and on-site hydrogen production, from multiphysics modeling to fabricated and tested prototypes.</p>
+        <p class="role lab"><a href="https://pilab.net.technion.ac.il/" target="_blank" rel="noopener">Process Intensification &amp; Reaction Engineering Lab</a> (PI Lab), Prof. Michael Patrascu</p>
+        <p class="pitch">Compact membrane reactors for onboard and on-site hydrogen production, from multiphysics modeling to prototype fabrication and testing.</p>
         <div class="actions">
           <a class="btn primary" href="https://scholar.google.co.in/citations?user=gJgesicAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://www.linkedin.com/in/devendra-yadav-139028128/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://orcid.org/0000-0002-7120-9288" target="_blank" rel="noopener">ORCID</a><a class="btn" href="https://www.scopus.com/authid/detail.uri?authorId=57202591508" target="_blank" rel="noopener">Scopus</a><a class="btn" href="#contact">Contact</a>
         </div>
@@ -202,8 +204,8 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
     <div class="facts">
       <div><strong id="m-journal">25</strong><span>journal articles</span></div>
       <div><strong id="m-other">9</strong><span>conference papers, book chapters &amp; other works</span></div>
-      <div><strong id="m-cites">522</strong><span>citations</span></div>
-      <div><strong id="m-h">14</strong><span>h-index</span></div>
+      <div><strong id="m-cites">678</strong><span>citations</span></div>
+      <div><strong id="m-h">16</strong><span>h-index</span></div>
       <div><strong id="m-i10">19</strong><span>i10-index</span></div>
       <div><strong id="m-reviewed">21</strong><span>journals reviewed for</span></div>
     </div>
@@ -212,16 +214,16 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
 
   <section id="about">
     <div class="wrap">
-      <header><p class="label">About</p><h2>About me</h2></header>
+      <header><p class="label">About</p><h2>Profile</h2></header>
       <div class="about">
         <div>
-          <p>I build hydrogen reactors, from the first model to the laboratory bench. At Technion I am developing a compact autothermal stacked-plate membrane reactor that converts methanol into pure hydrogen at the point of use, on board a vehicle or on site. My work spans multiphysics modeling, CAD design, fabrication of the real stack and its experimental testing.</p>
-          <p>I came to hydrogen from heat transfer. My M.Tech at IIT (ISM) Dhanbad was an experimental study of nanofluid coolants, for which I built my own measurement setup. My Ph.D. at Xi'an Jiaotong University focused on methanol steam reforming microreactors. I also spent four years as an Assistant Professor of Mechanical Engineering, where I designed and built thermal test rigs with my students.</p>
+          <p>Devendra Yadav is a mechanical engineer working on compact reactors for hydrogen production. His work combines multiphysics modeling with reactor design and experimental work. At Technion, he is developing an autothermal stacked-plate membrane reactor intended to produce pure hydrogen from methanol on board vehicles or on site.</p>
+          <p>His background is in heat transfer. His M.Tech at IIT (ISM) Dhanbad was an experimental study of nanofluids, and his Ph.D. at Xi'an Jiaotong University focused on methanol steam reforming microreactors. From 2018 to 2022 he taught mechanical engineering as an Assistant Professor and supervised student projects on heat exchangers and heat pipes.</p>
         </div>
         <div class="side">
           <div>
             <p class="label">Expertise</p>
-            <div class="tags"><span class="tag">Membrane reactors</span><span class="tag">Microreactors</span><span class="tag">Hydrogen production</span><span class="tag">Heat &amp; mass transfer</span><span class="tag">Prototype design &amp; fabrication</span><span class="tag">Experimental testing</span><span class="tag">Nanofluids &amp; rheology</span><span class="tag">CFD</span><span class="tag">Machine learning</span></div>
+            <div class="tags"><span class="tag">Membrane reactors</span><span class="tag">Microreactors</span><span class="tag">Hydrogen production</span><span class="tag">Heat &amp; mass transfer</span><span class="tag">Prototype design &amp; fabrication</span><span class="tag">Nanofluids &amp; rheology</span><span class="tag">CFD</span><span class="tag">Neural network modeling</span></div>
           </div>
           <div>
             <p class="label">Tools</p>
@@ -237,29 +239,36 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
       <header><p class="label">Research</p><h2>Current and past work</h2></header>
       <figure class="fig">
         <div class="fig-img"><img src="images/stacked-plate-reactor-concept.png" alt="Concept diagram: distributed methanol, water and air supply feed a compact stacked-plate autothermal membrane reactor; its pure hydrogen drives a PEM fuel cell that supplies electricity for vehicles, ships and stationary power" width="1826" height="720"></div>
-        <figcaption><p class="label">Concept: compact stacked-plate autothermal membrane reactor</p><p>Methanol, water and air go in, and pure hydrogen comes out for a PEM fuel cell. The same reactor can serve on-board power for vehicles and ships, or on-site power for stationary, backup and industrial use.</p></figcaption>
+        <figcaption><p class="label">Concept: compact stacked-plate autothermal membrane reactor</p><p>Methanol, water and air are fed to the reactor, and pure hydrogen is delivered to a PEM fuel cell. The concept is intended for on-board power in vehicles and ships, and for on-site stationary, backup and industrial power.</p></figcaption>
       </figure>
       <article class="project">
         <p class="when"><em>Postdoc</em>2024 – present</p>
         <div>
           <h3>Autothermal stacked-plate membrane reactor for onboard hydrogen production</h3>
-          <p class="d">Hydrogen is difficult to store and transport, but methanol is a liquid that today's fuel infrastructure already handles. This reactor turns methanol into fuel-cell-grade hydrogen where it is needed, in a unit compact enough for a vehicle. The concept is autothermal: burning the reactor's own off-gas supplies the heat for reforming, while a membrane separates pure hydrogen inside the same stack.</p>
-          <p class="d">I designed and fabricated the membrane reactor stack, including the membrane support, sealing and thermal integration, and I am conducting pressure-integrity and hydrogen permeation tests on it. Multiphysics modeling of the coupled reaction, heat and mass transfer drives the development of the autothermal system. My recent paper in the <i>Journal of Industrial and Engineering Chemistry</i> shows how mass transport limits the performance of plate-type membrane reactors.</p>
+          <p class="d">Hydrogen is difficult to store and transport, but methanol is a liquid that today's fuel infrastructure already handles. This reactor is designed to turn methanol into fuel-cell-grade hydrogen where it is needed, in a unit compact enough for a vehicle. In the autothermal concept, burning the reactor's own off-gas supplies the heat for reforming, while a membrane separates pure hydrogen inside the same stack.</p>
+          <p class="d">He designed the reactor from concept, including the membrane support, sealing and thermal integration, and contributed significantly to building it and its test unit in-house. Multiphysics models of the coupled reaction, heat and mass transfer guide the design. Hydrogen permeation and reforming experiments are being set up, with autothermal reforming tests to follow. His recent paper in the <i>Journal of Industrial and Engineering Chemistry</i> shows how mass transport limits the performance of plate-type membrane reactors.</p>
         </div>
       </article>
       <article class="project">
         <p class="when"><em>Ph.D.</em>2020 – 2024</p>
         <div>
           <h3>Methanol steam reforming microreactors</h3>
-          <p class="d">Microreactors make hydrogen production small, fast and controllable, but the evaporator that feeds them is often the weak link. I developed and modeled a coupled micro-evaporator and micro-reformer, and showed that a helical spiral channel design gives the best methanol conversion and efficiency. The work also produced two review papers in the <i>Journal of Power Sources</i> covering experimental and numerical progress in the field.</p>
+          <p class="d">Microreactors make hydrogen production small, fast and controllable, but the evaporator that feeds them is often the weak link. He developed and modeled a coupled micro-evaporator and micro-reformer, and found that a helical spiral channel gave the highest methanol conversion among the designs studied. The work also produced two review papers in the <i>Journal of Power Sources</i> covering experimental and numerical progress in the field.</p>
+        </div>
+      </article>
+      <article class="project">
+        <p class="when"><em>Collaboration</em>2024 – present</p>
+        <div>
+          <h3>Hydrogen bubble dynamics in water electrolysis</h3>
+          <p class="d">Gas bubbles that form on electrodes block active area and raise the energy cost of producing hydrogen by electrolysis. As a co-author with researchers at Xi'an Jiaotong University, he contributed to a series of studies on how bubbles grow, merge and detach, including a review in <i>Progress in Energy and Combustion Science</i>.</p>
         </div>
       </article>
       <article class="project">
         <p class="when"><em>M.Tech</em>2016 – 2018</p>
         <div>
-          <h3>Nanofluids as next-generation coolants</h3>
-          <p class="d">Conventional coolants such as water and ethylene glycol limit how much heat a heat exchanger or an electronics cooling system can remove. Adding nanoparticles raises thermal conductivity, but it also raises viscosity and therefore pumping power. My project asked whether that trade-off pays off.</p>
-          <p class="d">I prepared CeO₂, Al₂O₃ and carbon nanotube nanofluids and verified their stability. I built a transient hot-wire setup to measure their thermal conductivity, and measured viscosity and rheology over a wide range of temperatures and concentrations. From these data I trained neural network models that predict viscosity and thermal conductivity, so that a coolant can be evaluated without repeating every experiment.</p>
+          <h3>Nanofluids for heat transfer</h3>
+          <p class="d">Adding nanoparticles to coolants such as water and ethylene glycol raises their thermal conductivity, but also their viscosity and therefore the pumping power needed. His project measured this trade-off.</p>
+          <p class="d">He prepared CeO₂, Al₂O₃ and carbon nanotube nanofluids, checked their stability, built a transient hot-wire setup for thermal conductivity, and measured viscosity and rheology across a range of temperatures and concentrations. He then used these data to train neural network models for viscosity and thermal conductivity.</p>
         </div>
       </article>
     </div>
@@ -270,23 +279,23 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
       <header><p class="label">Hands-on experience</p><h2>Experimental and prototyping work</h2></header>
       <div class="hands">
         <div>
-          <h3>Building a real reactor stack</h3>
-          <p>I took the stacked-plate membrane reactor from CAD model to fabricated hardware, solving membrane support, sealing and thermal integration along the way.</p>
+          <h3>Reactor design and fabrication</h3>
+          <p>Concept and CAD design of a stacked-plate membrane reactor, and hands-on fabrication of the reactor and its test unit.</p>
           <div class="tags"><span class="tag">Creo</span><span class="tag">Membrane sealing</span><span class="tag">Thermal integration</span></div>
         </div>
         <div>
-          <h3>Testing the stack</h3>
-          <p>I am conducting pressure-integrity and hydrogen permeation tests on the fabricated stack to evaluate its performance.</p>
-          <div class="tags"><span class="tag">Pressure integrity</span><span class="tag">H₂ permeation</span></div>
+          <h3>Test setup</h3>
+          <p>Setting up the test unit for hydrogen permeation and methanol reforming experiments.</p>
+          <div class="tags"><span class="tag">Test rig setup</span><span class="tag">H₂ permeation</span><span class="tag">Methanol reforming</span></div>
         </div>
         <div>
-          <h3>Measuring nanofluid properties</h3>
-          <p>I built a transient hot-wire setup to measure thermal conductivity, and characterized the nanofluids by microscopy, stability analysis and rheometry.</p>
+          <h3>Nanofluid characterization</h3>
+          <p>Built a transient hot-wire setup for thermal conductivity, and characterized nanofluids by microscopy, stability analysis and rheometry.</p>
           <div class="tags"><span class="tag">Transient hot-wire</span><span class="tag">FESEM</span><span class="tag">TEM</span><span class="tag">Zeta potential</span><span class="tag">UV-Vis</span><span class="tag">Anton Paar SVM 3000</span><span class="tag">Bohlin Gemini rheometer</span></div>
         </div>
         <div>
           <h3>Thermal test rigs</h3>
-          <p>With my students, I designed and fabricated a triple tube heat exchanger and a heat pipe for electronics cooling, then measured how flow arrangement, coolant and orientation affect their performance.</p>
+          <p>Supervised the design and fabrication of a triple tube heat exchanger and a heat pipe for electronics cooling, and their performance tests.</p>
           <div class="tags"><span class="tag">Heat exchangers</span><span class="tag">Heat pipes</span><span class="tag">Electronics cooling</span></div>
         </div>
       </div>
@@ -298,7 +307,7 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
       <div>
         <header><p class="label">Experience</p><h2>Experience</h2></header>
         <ol class="tl">
-          <li><p class="yr">2024 – present</p><h3>Postdoctoral Fellow</h3><p>Technion – Israel Institute of Technology, Haifa</p></li>
+          <li><p class="yr">2024 – present</p><h3>Postdoctoral Fellow</h3><p>Technion – Israel Institute of Technology, Haifa</p><p><a href="https://pilab.net.technion.ac.il/" target="_blank" rel="noopener">Process Intensification &amp; Reaction Engineering Lab</a>, Prof. Michael Patrascu</p></li>
           <li><p class="yr">2019 – 2022</p><h3>Assistant Professor</h3><p>Galgotias College of Engineering and Technology, Greater Noida, India</p></li>
           <li><p class="yr">2018 – 2019</p><h3>Assistant Professor</h3><p>Axis Institute of Technology and Management, Kanpur, India</p></li>
         </ol>
@@ -308,7 +317,6 @@ footer{padding-block:28px;color:var(--muted);font-size:.85rem}
         <ol class="tl">
           <li><p class="yr">2020 – 2024</p><h3>Ph.D., Power Engineering and Engineering Thermophysics</h3><p>Xi'an Jiaotong University, China</p></li>
           <li><p class="yr">2016 – 2018</p><h3>M.Tech, Mechanical Engineering</h3><p>IIT (ISM) Dhanbad, India</p></li>
-          <li><p class="yr">2011 – 2015</p><h3>B.E., Mechanical Engineering</h3><p>Government Engineering College Raipur, India</p></li>
         </ol>
       </div>
     </div>
