@@ -1,39 +1,39 @@
 {
-  "citations": 727,
+  "citations": 737,
   "h_index": 17,
   "i10_index": 20,
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "Google Scholar",
   "articles": [
     {
       "title": "Advancements in microreactor technology for hydrogen production via steam reforming: A comprehensive review of experimental studies",
       "year": "2023",
-      "cited_by": 81
+      "cited_by": 82
     },
     {
       "title": "Evolution of hydrogen bubbles on a microelectrode driven by constant currents and its impact on potential response",
       "year": "2024",
-      "cited_by": 58
+      "cited_by": 60
     },
     {
       "title": "Rapid detachment of hydrogen bubbles for electrolytic water splitting driven by combined effects of Marangoni force and the electrostatic repulsion",
       "year": "2024",
-      "cited_by": 55
+      "cited_by": 56
     },
     {
       "title": "Unveiling micro-and nanoscale bubble dynamics for enhanced electrochemical water splitting",
       "year": "2025",
-      "cited_by": 46
+      "cited_by": 49
     },
     {
       "title": "Enhancing hydrogen bubble release from a microelectrode through precise tuning of Marangoni forces with nonionic surfactant",
       "year": "2024",
-      "cited_by": 45
+      "cited_by": 44
     },
     {
       "title": "Hydrogen bubble evolution and gas transport mechanism on a microelectrode determined by cathodic potential and temperature",
       "year": "2024",
-      "cited_by": 41
+      "cited_by": 42
     },
     {
       "title": "Density variation in nanofluids as a function of concentration and temperature",
@@ -48,12 +48,12 @@
     {
       "title": "How dual hydrogen bubble evolution inhibits electrolytic performance",
       "year": "2025",
-      "cited_by": 35
+      "cited_by": 36
     },
     {
       "title": "A unique multilayer perceptron model (ANN) for different oxide/EG nanofluid\u2019s viscosity from the experimental study",
       "year": "2020",
-      "cited_by": 33
+      "cited_by": 34
     },
     {
       "title": "A comprehensive review of the effects of various factors on the thermal conductivity and rheological characteristics of CNT nanofluids: D. Yadav, M. Sanserwal",
@@ -128,7 +128,7 @@
     {
       "title": "A systematic multi-criteria framework for selecting hydrogen production methods",
       "year": "2026",
-      "cited_by": 6
+      "cited_by": 7
     },
     {
       "title": "The current state and potential of canal top solar power plants in India",
